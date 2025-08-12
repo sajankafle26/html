@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1" cellpadding="10px" cellspacing="3px">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>Harry</td>
+            <td colspan="2">28</td>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>35</td>
+            <td rowspan="2">USA</td>
+        </tr>
+         <tr>
+            <td>SIta</td>
+            <td>35</td>
+        </tr>
+    </table>
+
+    <table border="1" cellpadding="10px">
+        <tr>
+            <td rowspan="2"></td>
+            <th colspan="2">Average</th>
+            <th rowspan="2">Red Eye</th>
+        </tr>
+        <tr>
+            <th>Height</th>
+            <th>Weight</th>
+        </tr>
+        <tr>
+            <th>Males</th>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+    </table>
+
+<form>
+   <label for="a">Enter First Name </label>
+   <input name="fname" type="text" id="a">
+   <hr>
+   <label for="b"> Enter Last Name </label>
+   <input name="lname" type="text" id="b">
+   <hr>
+   <label for="c">Enter age </label>
+   <input name="age" type="number" min="0" max="90" id="c">
+   <hr>
+   <button>Send</button>
+</form>
+</body>
+</html>
